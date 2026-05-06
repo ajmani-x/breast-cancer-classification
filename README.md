@@ -25,8 +25,8 @@ Performed basic EDA using pandas:
 - `.describe()`
 - Null value check
 
-✔ No missing values found  
-✔ All features are numeric
+ No missing values found  
+ All features are numeric
 
 ---
 
@@ -102,11 +102,11 @@ Since this was slightly lower than the base model’s test accuracy, the origina
 
 As I continue learning Machine Learning, I plan to enhance this project by adding:
 
-- 🔹 Feature standardization (e.g., StandardScaler)
-- 🔹 ROC curve and AUC score for better evaluation
-- 🔹 Cross-validation score comparison
-- 🔹 Model pipeline
-- 🔹 Better visualizations
+- Feature standardization (e.g., StandardScaler)
+- ROC curve and AUC score for better evaluation
+- Cross-validation score comparison
+- Model pipeline
+- Better visualizations
 
 These will be incorporated once I study these topics in detail.
 
@@ -127,7 +127,7 @@ These will be incorporated once I study these topics in detail.
 **Aryan Ajmani**  
 ---
 
-⭐ If you found this project helpful, feel free to star the repository!
+If you found this project helpful, feel free to star the repository!
 
 
 
