@@ -1,4 +1,4 @@
-# 🩺 Breast Cancer Classification using Logistic Regression
+# Breast Cancer Classification using Logistic Regression
 
 This project builds a machine learning model to classify breast cancer tumors as **malignant** or **benign** using the Breast Cancer Wisconsin dataset from `sklearn`.
 
@@ -6,7 +6,7 @@ The goal is to apply Logistic Regression, perform basic EDA, evaluate the model,
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 - Source: `sklearn.datasets.load_breast_cancer()`
 - Samples: 569
@@ -17,7 +17,7 @@ The goal is to apply Logistic Regression, perform basic EDA, evaluate the model,
 
 ---
 
-## 🔍 Exploratory Data Analysis (EDA)
+## Exploratory Data Analysis (EDA)
 
 Performed basic EDA using pandas:
 - `.head()`, `.tail()`
@@ -30,7 +30,7 @@ Performed basic EDA using pandas:
 
 ---
 
-## ⚙️ Model Used
+## Model Used
 
 - Algorithm: **Logistic Regression**
 - Library: `scikit-learn`
@@ -42,20 +42,20 @@ The dataset was split into training and testing sets using a 67:33 ratio.
 
 ---
 
-## 📈 Model Evaluation
+## Model Evaluation
 
 Evaluation metrics used:
 - Accuracy Score
 - Confusion Matrix
 - Classification Report (Precision, Recall, F1-score)
 
-### ✅ Accuracy Achieved: ≈ 96.8%
+### Accuracy Achieved: ≈ 96.8%
 
 A confusion matrix was also plotted using matplotlib to visualize predictions.
 
 ---
 
-## 📌 Results Summary
+## Results Summary
 
 - Accuracy: ~96.8%
 - High precision and recall for both malignant and benign classes
@@ -64,7 +64,7 @@ A confusion matrix was also plotted using matplotlib to visualize predictions.
 
 ---
 
-## 🔎 Hyperparameter Tuning
+## Hyperparameter Tuning
 
 GridSearchCV was used to tune:
 - `C`
@@ -76,7 +76,7 @@ Since this was slightly lower than the base model’s test accuracy, the origina
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 1. Clone this repository.
 
@@ -88,7 +88,7 @@ Since this was slightly lower than the base model’s test accuracy, the origina
 
 ---
 
-## 🧠 Key Learnings
+## Key Learnings
 
 - How Logistic Regression works for binary classification
 - Importance of EDA before modeling
@@ -98,7 +98,7 @@ Since this was slightly lower than the base model’s test accuracy, the origina
 
 ---
 
-## 🚀 Future Improvements
+## Future Improvements
 
 As I continue learning Machine Learning, I plan to enhance this project by adding:
 
@@ -112,7 +112,7 @@ These will be incorporated once I study these topics in detail.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python  
 - NumPy  
@@ -122,12 +122,9 @@ These will be incorporated once I study these topics in detail.
 
 ---
 
-## 👤 Author
+## Author
 
 **Aryan Ajmani**  
-Aspiring ML Engineer | Learning ML & DL fundamentals  
-GitHub: https://github.com/ajmani-x
-
 ---
 
 ⭐ If you found this project helpful, feel free to star the repository!
